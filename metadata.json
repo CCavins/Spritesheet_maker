@@ -1,0 +1,5 @@
+{
+  "name": "Sprite Manager",
+  "description": "Upload any image or sprite sheet to automatically detect, convert, and manage individual sprites into centered transparent PNGs ready for your game or project.",
+  "requestFramePermissions": []
+}
